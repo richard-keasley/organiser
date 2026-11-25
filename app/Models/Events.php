@@ -18,7 +18,7 @@ function inhouse($id) {
 		$sql = "SELECT tblEvent.* FROM tblEvent 
 		INNER JOIN tblPerson ON tblEvent.PersonID = tblPerson.PersonID
 		WHERE tblPerson.HouseID={$id}
-		ORDER BY tblEvent.RemDate;";
+		ORDER BY tblEvent.EvDate, tblEvent.EvDate0;";
 		$query = $this->db->query($sql);
 		$retval = $query->getResult($this->returnType);
 		\App\Libraries\cache::set($ckey, $retval);

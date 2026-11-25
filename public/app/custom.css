@@ -133,6 +133,12 @@ table.grid td {
 	height: 1em;
 }
 
+@media (min-width: 768px) {
+.col-md-auto {
+	max-width:24em;
+}
+}
+
 @media screen {
 
 body#body-app {

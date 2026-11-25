@@ -3,16 +3,15 @@
 $this->section('main'); ?>
 <div class="row">
 
-<section class="col-md-auto" style="max-width:20em"><div class="sticky-top">
+<section class="col-md-auto"><div class="sticky-top">
 
 <div id="reminders-container" class="my-1"><?php
 echo $this->include('events/reminders');
 ?></div>
 
-<div class="input-group my-1">
-<input type="text" class="form-control" placeholder="search" onKeyup="apilib.showfilter(this, '#house-list li');">
-<span class="input-group-text" id="basic-addon1"><i class="bi bi-search"></i></span>
-</div>
+<?php 
+echo new \App\Cells\filter('#house-list li');
+?>
 
 <?php echo form_open(); ?>
 <div class="row my-1">
@@ -37,7 +36,7 @@ echo form_button($attrs, $label);
 
 </div></section>
 
-<section class="col-md-auto" style="max-width:20em;">
+<section class="col-md-auto">
 
 <div>
 <ul id="house-list" class="nav flex-column overflow-hidden"><?php

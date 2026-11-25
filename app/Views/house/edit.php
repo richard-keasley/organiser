@@ -10,7 +10,7 @@ $this->section('main'); ?>
 		'name' => "HouseTitle",
 		'value' => $house->HouseTitle,
 		'class' => "form-control",
-		'onKeyup' => "houseedit.house.dirty(this)",
+		'onKeyup' => "houseedit.house.container.dirty(this)",
 	];
 	echo form_input($attrs);
 	?>
@@ -22,7 +22,7 @@ $this->section('main'); ?>
 		'name' => "defName2",
 		'value' => $house->defName2,
 		'class' => "form-control",
-		'onKeyup' => "houseedit.house.dirty(this)",
+		'onKeyup' => "houseedit.house.container.dirty(this)",
 	];
 	echo form_input($attrs);
 	?>
@@ -145,9 +145,15 @@ tr: {
 },
 
 house: {
-	dirty: function(el) {
-		var container = $(el).closest('fieldset');
-		container.addClass('bg-warning bg-opacity-25');
+	container: {
+		clean: function(el) { this._warn(el, 0); },
+		dirty: function(el) { this._warn(el, 1); },
+		_warn: function(el, set) {
+			const classname = 'bg-warning bg-opacity-25';
+			const container = $(el).closest('fieldset');
+			if(set) container.addClass(classname);
+			else container.removeClass(classname);
+		},
 	},
 	
 	update: function(el) {
@@ -177,6 +183,7 @@ house: {
 		})
 		.always(function() {
 			el.disabled = false;
+			houseedit.house.container.clean(el);
 		});
 	},
 },
@@ -228,12 +235,10 @@ contacts: {
 	description: function(el) {
 		var input = new trinputs(el);
 		input.dirty();
-		
-		var rowdes = [];
-		input.tr.find('[data-fldname=des_select]').each(function() {
-			rowdes.push( $( this ).find(":selected").text() );
-		});
-		input.tr.find('[name=ConDes]').val(rowdes.join(': '));
+			
+		var rowdes = input.tr.find('[name=PersonID] :selected').text();
+		if(rowdes.substring(0,1)=='[') rowdes = '';
+		input.tr.find('[name=ConDes]').val(rowdes);
 		
 		var $src = input.tr.find('[name=ConAdd]');
 		var srcval = $src.val();
