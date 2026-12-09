@@ -21,7 +21,7 @@ $attrs = [
 echo new \App\Cells\input('newhouse', '', $attrs);
 
 $attrs = [
-	'class' => "btn btn-sm btn-success",
+	'class' => "btn btn-sm btn-outline-success px-2 py-0 fs-4 fw-bold",
 	'title' => "add new house",
 	'type' => "submit"
 ];
