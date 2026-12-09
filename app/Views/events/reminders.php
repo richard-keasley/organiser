@@ -16,7 +16,7 @@ foreach(model('EventTypes')->options() as $val=>$label) {
 
 $tr = [];
 $date_format = 'd-M-y';
-$des_format = '<div style="max-width:10em" class="text-nowrap overflow-hidden">%s</div>';
+$des_format = '<div style="max-width:12em" class="text-nowrap text-truncate">%s</div>';
 foreach($events as $event) {
 	
 	$href = "/view/{$event->person->HouseID}";

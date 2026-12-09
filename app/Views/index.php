@@ -9,20 +9,17 @@ $this->section('main'); ?>
 echo $this->include('events/reminders');
 ?></div>
 
-<?php 
-echo new \App\Cells\filter('#house-list li');
-?>
+<?php echo new \App\Cells\filter('#house-list li'); ?>
 
 <?php echo form_open(); ?>
-<div class="row my-1">
-<div class="col-auto"><?php
+<div class="input-group mt-3"><?php
 $attrs = [
 	'class' => "form-control",
 	'placeholder' => "new house",
+	
 ];
 echo new \App\Cells\input('newhouse', '', $attrs);
-?></div>
-<div class="col-auto"><?php
+
 $attrs = [
 	'class' => "btn btn-sm btn-success",
 	'title' => "add new house",
@@ -30,7 +27,8 @@ $attrs = [
 ];
 $label = '<i class="bi bi-plus"></i>';
 echo form_button($attrs, $label);
-?></div>
+
+?>
 </div>
 <?php echo form_close(); ?>
 

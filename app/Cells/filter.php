@@ -12,7 +12,7 @@ function __construct($target='search') {
 
 function __tostring() : string  {
 ob_start(); ?>
-<div class="input-group my-1" style="max-width:18em"><?php
+<div class="input-group my-1 width-col"><?php
 $attrs = [
 	'type' => "text",
 	'class' => "form-control",
