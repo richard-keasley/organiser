@@ -16,23 +16,26 @@ foreach(model('EventTypes')->options() as $val=>$label) {
 
 $tr = [];
 $date_format = 'd-M-y';
-$des_format = '<div style="max-width:12em" class="text-nowrap text-truncate">%s</div>';
+$des_format = '<div style="max-width:12em" class="text-truncate">%s</div>';
 foreach($events as $event) {
-	
 	$href = "/view/{$event->person->HouseID}";
-	$label = $event->EvDes ? 
-		$event->EvDes : 
-		$evtype_opts[$event->EvTypeID] ?? "??";
-	$tr['description'] = sprintf($des_format, anchor($href, $label));
-	
+		
 	$tr['date'] = [
 		'data-fldname' => "evdate",
 		'data' => $event->EvDate ? 
 			$event->EvDate->format($date_format) : 
 			sprintf('<em>%s</em>', $event->RemDate->format($date_format)),
 	];
-		
-	$tr['_'] = $event->getRembtn('reminders');
+	
+	$label = $event->EvDes ? 
+		$event->EvDes : 
+		$evtype_opts[$event->EvTypeID] ?? "??";
+	$tr['description'] = sprintf($des_format, anchor($href, $label));
+
+	$tr['_'] = [
+		'class' => "text-end",
+		'data' => $event->getRembtn('reminders')
+	];
 	
 	$tbody[] = $tr;
 }

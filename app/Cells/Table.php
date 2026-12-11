@@ -24,7 +24,7 @@ function __construct($config="table") {
 			],
 			
 			'list' => [
-				'table_open' => '<table class="table table-sm table-borderless w-auto">',
+				'table_open' => '<table class="table table-sm table-borderless m-0">',
 			],
 			
 			default => [
