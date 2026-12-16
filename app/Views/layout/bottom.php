@@ -99,14 +99,20 @@ update: function(btn) {
 }
 
 };
+
+if('serviceWorker' in navigator) {
+	// console.log("register service worker");
+	navigator.serviceWorker.register('/sw.js')
+	.then(function(reg) {
+		// console.log('Registration succeeded');
+	})
+	.catch(function(error) {
+		// console.warn('Registration failed - ' + error);
+	});
+} 
+else {
+	// console.log("serviceWorker not available");
+}
 </script>
 <?php
-
-$links = [
-[
-	'src' => "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js",
-	'integrity' => "sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI",
-	'crossorigin' => "anonymous",
-],
-];
-foreach($links as $attrs) echo script_tag($attrs);
+echo script_tag("/app/lib/bootstrap.bundle.min.js");

@@ -6,25 +6,26 @@ echo (empty($this->sections['title'])) ?
 	esc($title ?? 'organiser') : 
 	$this->renderSection('title') ;
 ?></title>
-<link href="https://fonts.googleapis.com" rel="preconnect">
-<link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap" rel="stylesheet">
-<?php  /*
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" type="text/css">
-*/ ?>
-<link href="/app/style.css" rel="stylesheet" type="text/css">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" rel="stylesheet" type="text/css">
+<link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Didact+Gothic&amp;display=swap" type="text/css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" type="text/css">
 <?php
-
 $links = [
 [
-	'href' => "app/custom.css",
+	'href' => "app/style.css",
+	'rel' => "stylesheet",
+	'type' => "text/css",
 ],
 [
-	'rel' => "shortcut icon",
-	'type' => "image/png",
 	'href' => "favicon.ico",
+	'rel' => "shortcut icon",
+	'type' => "image/x-icon",
 ],
+[
+	'href' => "app/manifest.json",
+	'rel' => "manifest",
+]
 ];
 foreach($links as $attrs) echo link_tag($attrs);
 
