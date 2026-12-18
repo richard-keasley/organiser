@@ -16,7 +16,7 @@ function __tostring() : string  {
 	for($row=1; $row <= $this->rows; $row++) {
 		echo '<tr>';
 		for ($col=1; $col <= $this->cols; $col++) {
-			echo '<td class="border"></td>';
+			echo '<td class="border p-2"></td>';
 		}
 		echo '</tr>';
 	}

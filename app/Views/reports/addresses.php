@@ -19,17 +19,22 @@ foreach($houses as $house) {
 	foreach($house->contacts as $contact) {
 		$tbody[] = [
 			sprintf($ico_format, $contact->type['icon']),
-			$contact->ConDes,
+			$contact->ConDes ? $contact->ConDes : '<em>home</em>',
 			$contact->link,
 		];
 	}
 	
 	if($tbody) {
-		echo '<section>';
-		echo "<h3>{$house->HouseTitle}</h3>";
-		$table = new \App\Cells\Table('list');
-		$table->autoHeading = false;
-		echo $table->generate($tbody);
+		echo '<section class="my-3">';
+		echo "<h4>{$house->HouseTitle}</h4>";
+		
+		echo '<div class="d-grid gap-2" style="grid-template-columns:auto auto auto;justify-content: start;">';
+		$format = '<div>%s</div>';
+		foreach($tbody as $row) {
+			foreach($row as $cell) printf($format, $cell);
+		}
+		echo '</div>';
+		
 		echo '</section>';
 	}
 }

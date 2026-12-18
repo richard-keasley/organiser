@@ -14,7 +14,7 @@ foreach($groups as $group) {
 
 	printf($header, $group['GrpDes'], count($houses));
 	?>
-	<div class="d-grid gap-1" style="grid-template-columns: 3em 1fr"><?php
+	<div class="d-grid gap-1" style="grid-template-columns:auto 1fr"><?php
 	foreach($houses as $house) { 
 		echo $boxes;
 		
