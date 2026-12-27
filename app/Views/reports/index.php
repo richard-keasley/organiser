@@ -41,6 +41,7 @@ foreach($groups as $group) { ?>
 	$attrs = [
 		'value' => $group['GroupID'],
 		'data-supergroup' => $group['supergroup'],
+		'onChange' => "reporting.update()",
 	];
 	echo new \App\Cells\input\checkbox('GroupID', false, $attrs);
 	echo $group['GrpDes'];
@@ -61,13 +62,14 @@ foreach($files as $file) {
 }
 $attrs = [
 	'class' => "form-control",
+	'onChange' => "reporting.update()",
 ];
 echo new \App\Cells\input\select('report', '', $options, $attrs);
 ?></div>
 
 <div class="col-auto">
 <div>
-<button class="btn btn-primary" type="button" onClick="reporting.select()">GO</button>
+<button id="go" class="btn btn-primary" type="button" onClick="reporting.select()" disabled="disabled">GO</button>
 </div>
 </div>
 
@@ -76,15 +78,22 @@ echo new \App\Cells\input\select('report', '', $options, $attrs);
 <script>
 const reporting = {
 	
-supergroup: function (el) {
+update: function() {
+	var sg = $('#sg-checks [type=checkbox]:checked').length;
+	var report = $('[name=report]').val() !== '0';
+	var enabled = (sg && report) ? true : false ;
+	$('#go')[0].disabled = !enabled;
+},
+	
+supergroup: function(el) {
 	var sgname = el.dataset.sgname;
-	console.log(`#${sgname}#`);
 	if(sgname=='_') {	
 		$(`#sg-checks [type=checkbox]`).prop('checked', false);
 	}
 	else {
 		$(`#sg-checks [data-supergroup=${sgname}]`).prop('checked', true);
 	}
+	this.update();
 },
 
 select: function() {
