@@ -1,0 +1,29 @@
+@media screen {
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overscroll-behavior: none; 
+}
+
+body#body-app {
+	display: grid;
+	grid-template-rows: auto minmax(0, 1fr); 
+	grid-template-columns: 1fr;
+	height: 100dvh;
+	width: 100%;
+	min-width: 23em;
+	max-width: 75em;
+	margin: 0 auto;
+	overflow: hidden;
+}
+
+body#body-app header {
+	min-width:0;
+}
+
+body#body-app main {
+	padding-bottom: 4em;
+}
+
+}

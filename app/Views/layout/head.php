@@ -36,20 +36,6 @@ $links = [
 ];
 foreach($links as $attrs) echo script_tag($attrs);
 ?>
-<style>
-@media screen {
-	
-body#body-app {
-	display: grid;
-	grid-template-rows: auto 1fr;
-	grid-template-columns: 1fr;
-	height: 100dvh;
-	width: 100dvw;
-	min-width: 23em;
-	max-width: 75em;
-	margin: 0 auto;
-	overflow: hidden;
-}
-
-}
-</style>
+<style><?php
+include __DIR__ . '/custom.css';
+?></style>

@@ -6,7 +6,7 @@ echo $this->renderSection('head');
 ?></head>
 <body id="body-app">
 
-<header class="container-fluid bg-body-tertiary position-relative d-print-none" style="min-width:0">
+<header class="container-fluid bg-body-tertiary position-relative d-print-none">
 <?php
 $attrs = [
 	'class' => "img-brand",

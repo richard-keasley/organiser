@@ -4,6 +4,10 @@ namespace App\Cells;
 
 class grid implements \stringable {
 	
+private $cols = 0;
+private $rows = 0;
+private $class = '';
+	
 function __construct($cols=1, $rows=1, $class="grid") {
 	$this->cols = $cols;
 	$this->rows = $rows;

@@ -2,7 +2,7 @@
 
 $this->section('main'); 
 
-$f_open = '<fieldset class="border p-2 my-1"><legend>%s</legend>';
+$f_open = '<fieldset class="blockmark blockmark-%s">';
 $f_close = '</fieldset>';
 
 $people = [];
@@ -10,7 +10,7 @@ foreach($house->people as $person) {
 	if(!$person->houseperson) $people[] = $person;
 }
 if($people) {
-	printf($f_open, 'People'); ?>
+	printf($f_open, 'red'); ?>
 	<ul class="nav flex-column"><?php
 	$format = '<li>%s</li>';
 	foreach($people as $person) {
@@ -21,7 +21,7 @@ if($people) {
 }
 
 if($house->contacts) {
-printf($f_open, 'Contacts'); ?>
+printf($f_open, 'blue'); ?>
 <div class="d-grid gap-2" style="grid-template-columns: 1em auto;">
 <?php
 $format = '%s<div class="text-secondary text-opacity-75">%s</div>';
@@ -29,7 +29,7 @@ $format = '%s<div class="text-secondary text-opacity-75">%s</div>';
 foreach($house->contacts as $contact) {
 	echo $contact->icon;
 	?>
-	<div class="d-md-flex gap-2"><?php
+	<div class="d-sm-flex gap-2"><?php
 	printf($format, $contact->link, $contact->ConDes);
 	?></div>
 	<?php
@@ -40,7 +40,7 @@ foreach($house->contacts as $contact) {
 }
 
 if($house->groups) {
-printf($f_open, 'Groups'); ?>
+printf($f_open, 'green'); ?>
 <ul class="nav flex-column"><?php
 $format = '<li class="nav-item">%s</li>';
 $attrs = ['class' => "nav-link"];
@@ -52,13 +52,11 @@ foreach($house->groups as $group) {
 <?php echo $f_close; 
 }
 
-if($house->events) {
-printf($f_open, 'Events'); ?>
-<div id="reminders-container"><?php
+if($house->events) { ?>
+<section id="reminders-container"><?php
 echo $this->include('house/view-events');
-?></div>
-<?php echo $f_close; 
-}
+?></section>
+<?php  	}
 
 $this->endSection();
 
