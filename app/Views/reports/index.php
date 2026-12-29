@@ -91,7 +91,10 @@ supergroup: function(el) {
 		$(`#sg-checks [type=checkbox]`).prop('checked', false);
 	}
 	else {
-		$(`#sg-checks [data-supergroup=${sgname}]`).prop('checked', true);
+		var checkboxes = $(`#sg-checks [data-supergroup=${sgname}]`);
+		$.each(checkboxes, function(key, checkbox) {
+			checkbox.checked = !checkbox.checked;
+		});
 	}
 	this.update();
 },

@@ -8,6 +8,7 @@ $links = [
 	'setup/events' => "Events",
 	'setup/contacts' => "Contacts",
 	'setup/auth' => "Security",
+	'setup/about' => "About",
 ];
 
 $format = '<li class="nav-item"><a class="nav-link" href="%s">%s</a></li>';

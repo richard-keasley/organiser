@@ -1,32 +1,35 @@
 {
-  "name": "Personal organiser",
-  "short_name": "organiser",
-  "start_url": "/",
-  "scope": "/",
-  "icons": [
-    {
-      "src": "/favicon.ico",
-      "type": "image/x-icon"
-    },
-    {
-      "src": "/app/favicon-256x256.png",
-      "sizes": "256x256",
-      "type": "image/png"
-    }
-  ],
-  "theme_color": "#f29b4f",
-  "background_color": "#ffffff",
-  "display": "standalone",
-  "display_override": [
-    "window-controls-overlay",
-    "standalone"
-  ],
-  "id": "basecamp-organiser",
-  "description": "Birthdays and anniversary reminders",
-  "lang": "en-GB",
-  "handle_links": "preferred",
-  "prefer_related_applications": false,
-  "orientation": "any",
-  "categories": [ ],
-  "dir": "ltr"
+	"name": "Personal organiser",
+	"short_name": "organiser",
+	"start_url": "/",
+	"scope": "/",
+	"icons": [
+		{
+			"src": "/app/favicon/web-app-manifest-192x192.png",
+			"sizes": "192x192",
+			"type": "image/png",
+			"purpose": "maskable"
+		},
+		{
+			"src": "/app/favicon/web-app-manifest-512x512.png",
+			"sizes": "512x512",
+			"type": "image/png",
+			"purpose": "maskable"
+		}
+	],
+	"theme_color": "#f29b4f",
+	"background_color": "#ffffff",
+	"display": "standalone",
+	"display_override": [
+		"window-controls-overlay",
+		"standalone"
+	],
+	"id": "basecamp-organiser",
+	"description": "Birthdays and anniversary reminders",
+	"lang": "en-GB",
+	"handle_links": "preferred",
+	"prefer_related_applications": false,
+	"orientation": "any",
+	"categories": [ ],
+	"dir": "ltr"
 }

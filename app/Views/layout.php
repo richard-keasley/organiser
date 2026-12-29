@@ -5,18 +5,18 @@ echo $this->include('layout/head');
 echo $this->renderSection('head'); 
 ?></head>
 <body id="body-app">
-
-<header class="container-fluid bg-body-tertiary position-relative d-print-none">
 <?php
 $attrs = [
 	'class' => "img-brand",
-	'src' => site_url('app/brand.png'),
+	'src' => site_url('app/favicon/favicon.svg'),
 ];
 echo img($attrs);
 ?>
-<h1 class="overflow-x-hidden text-nowrap"><?php 
+<header class="container-fluid bg-body-tertiary position-relative d-print-none">
+
+<h1 class="table-responsive"><div class="text-nowrap"><?php 
 echo esc($heading ?? $title);
-?></h1>
+?></div></h1>
 
 <nav class="d-flex justify-content-between">
 <div class="navbar gap-1"><?php 

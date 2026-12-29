@@ -8,7 +8,7 @@ echo $this->renderSection('pageStyles')
 <main role="main" class="container"><?php
 $attrs = [
 	'class' => "img-brand",
-	'src' => site_url('app/brand.png'),
+	'src' => site_url('app/favicon/favicon.svg'),
 ];
 echo img($attrs);
 echo $this->renderSection('main');

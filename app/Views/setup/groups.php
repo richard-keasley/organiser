@@ -9,7 +9,7 @@ $link_attrs = [
 
 $grp_attrs = [
 	'class' => "form-control",
-	'onChange' => "groupsedit.dirty(this)",
+	'onKeyup' => "groupsedit.dirty(this)",
 	'placeholder' => "group name",
 ];
 
@@ -68,11 +68,8 @@ $tr = [
 ];
 $tbody[] = $tr;
 
-$thead = array_keys($tr);
-$last = array_key_last($thead);
-$thead[$last] = '';
 $table = new \App\Cells\Table('responsive');
-$table->setHeading($thead);
+$table->autoheading = false;
 echo $table->generate($tbody);
 
 $this->endSection();

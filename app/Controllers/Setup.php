@@ -42,4 +42,9 @@ function getAuth() {
 	return view('setup/auth', $this->data);
 }
 
+function getAbout() {
+	$this->data['title'] = "About";
+	return view('setup/about', $this->data);
+}
+
 }

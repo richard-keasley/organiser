@@ -1,9 +1,21 @@
+.blockmark.blockmark-green {
+	--bs-border-color: #afa8;
+}
+.blockmark.blockmark-blue {
+	--bs-border-color: #aaf8;
+}
+
+
 @media screen {
 
+.table {
+	--bs-table-bg: transparent;
+}
+
 html, body {
-  margin: 0;
-  padding: 0;
-  overscroll-behavior: none; 
+	margin: 0;
+	padding: 0;
+	overscroll-behavior: none; 
 }
 
 body#body-app {
@@ -19,11 +31,22 @@ body#body-app {
 }
 
 body#body-app header {
-	min-width:0;
+	min-width: 0;
+	z-index: 1;
 }
 
 body#body-app main {
 	padding-bottom: 4em;
+	z-index: 1;
+}
+
+body#body-app .img-brand {
+	position: fixed;
+	width: 40%;
+	right: 0;
+	bottom: 0;
+	opacity: 0.07;
+	z-index: 0;
 }
 
 }

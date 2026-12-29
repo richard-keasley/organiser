@@ -19,7 +19,6 @@ $dates = [];
 $arr = ['start'=>"EvDate0", 'next'=>"EvDate", 'reminder'=>"RemDate"];
 foreach($arr as $colname=>$dbkey) {
 	$dates[$colname] = [
-		'style' => "width:9em",
 		'class' => "form-control",
 		'name' => $dbkey,
 		'onChange' => "houseedit.tr.dirty(this)",

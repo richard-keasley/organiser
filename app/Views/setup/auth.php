@@ -10,7 +10,7 @@ echo form_open(attributes:$attrs);
 
 $fldnames = [
 	'allowRegistration' => 'Allow new users',
-	'allowMagicLinkLogins' => "Enabled magic login links"
+	'allowMagicLinkLogins' => "Enable magic login links"
 ];
 $attrs = [
 	'onClick' => "authedit.settings(this)"
@@ -31,10 +31,7 @@ echo $this->include('setup/auth-users');
 <?php 
 $this->endSection();
 
-$this->section('nav'); 
-$this->endSection();
-
-$this->section('nav');?> 
+$this->section('bottom');?> 
 <script>
 const authedit = {
 	

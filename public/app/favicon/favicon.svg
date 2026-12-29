@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>RealFaviconGenerator</dc:creator><dc:source>https://realfavicongenerator.net</dc:source></rdf:Description></rdf:RDF></metadata><g clip-path="url(#SvgjsClipPath1258)"><rect width="1000" height="1000" fill="#ffffff"></rect><g transform="matrix(1.0112359550561798,0,0,1.0112359550561798,50,50)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 890" width="890" height="890"><defs>
+    <!-- True transparent outer trim mask (thins outer silhouette without white halo) -->
+    <mask id="book-outer-mask">
+      <rect width="890" height="890" fill="black"></rect>
+      <path fill="white" d="M 626.5 900 L 606.5 898 L 128.5 758 L 108.5 749 L 91 730.5 L 85 716.5 L 83 703.5 L 83 71.5 L 86 59.5 L 94.5 48 L 169.5 1 L 186.5 -6 L 207.5 -10 L 223.5 -10 L 240.5 -7 L 736.5 133 L 757.5 143 L 767 151.5 L 776 164.5 L 782 179.5 L 784 191.5 L 784 282.5 L 788.5 285 L 800 297.5 L 805 308.5 L 807 321.5 L 806 410.5 L 799 426.5 L 784 438.5 L 784 481.5 L 798 494.5 L 806 512.5 L 807 601.5 L 805 614.5 L 801 623.5 L 792.5 633 L 784 638.5 L 783 788.5 L 781 795.5 L 772 810.5 L 758.5 821 L 743.5 826 L 730.5 826 L 715.5 821 L 670.5 849 L 666 869.5 L 657 884.5 L 646.5 893 L 626.5 900 Z"></path>
+      <path fill="none" stroke="black" stroke-width="20" stroke-linejoin="round" d="M 626.5 900 L 606.5 898 L 128.5 758 L 108.5 749 L 91 730.5 L 85 716.5 L 83 703.5 L 83 71.5 L 86 59.5 L 94.5 48 L 169.5 1 L 186.5 -6 L 207.5 -10 L 223.5 -10 L 240.5 -7 L 736.5 133 L 757.5 143 L 767 151.5 L 776 164.5 L 782 179.5 L 784 191.5 L 784 282.5 L 788.5 285 L 800 297.5 L 805 308.5 L 807 321.5 L 806 410.5 L 799 426.5 L 784 438.5 L 784 481.5 L 798 494.5 L 806 512.5 L 807 601.5 L 805 614.5 L 801 623.5 L 792.5 633 L 784 638.5 L 783 788.5 L 781 795.5 L 772 810.5 L 758.5 821 L 743.5 826 L 730.5 826 L 715.5 821 L 670.5 849 L 666 869.5 L 657 884.5 L 646.5 893 L 626.5 900 Z"></path>
+    </mask>
+
+    <clipPath id="emblem-clip">
+      <path d="M 477.5 704 L 467.5 704 L 458.5 699 L 400.5 649 L 342.5 667 L 331.5 667 L 324.5 664 L 315 652.5 L 314 638.5 L 328 575.5 L 279 514.5 L 274 505.5 L 274 493.5 L 276 488.5 L 282.5 482 L 289.5 479 L 298.5 479 L 348.5 487 L 356 486.5 L 357 423.5 L 362 416.5 L 370.5 410 L 378.5 408 L 392 409.5 L 380.5 403 L 372 394.5 L 364 380.5 L 361 366.5 L 363 348.5 L 372 330.5 L 390 304.5 L 396 289.5 L 406.5 284 L 413.5 286 L 421 294.5 L 445 339.5 L 452 360.5 L 452 380.5 L 447 393.5 L 436.5 406 L 421.5 413 L 420 418.5 L 445.5 428 L 456 440.5 L 458 446.5 L 458 514.5 L 527.5 541 L 533 545.5 L 538 556.5 L 537 567.5 L 529.5 578 L 481 610.5 L 493 685.5 L 490 694.5 L 483.5 701 L 477.5 704 Z"></path>
+    </clipPath>
+  <clipPath id="SvgjsClipPath1258"><rect width="1000" height="1000" x="0" y="0" rx="150" ry="150"></rect></clipPath></defs><g mask="url(#book-outer-mask)">
+    <rect width="890" height="890" fill="#2B1E1A"></rect>
+
+    <!-- Back Cover Rim (Top & Right Edge) -->
+    <path fill="#5A3324" stroke="#5A3324" stroke-width="18" stroke-linejoin="round" d="M 756 272.5 L 755 185.5 L 749 173.5 L 740.5 165 L 723.5 158 L 224.5 18 L 207.5 18 L 190.5 22 L 124.5 61 L 113.5 68 L 111 71.5 L 117.5 76 L 124.5 78 L 189.5 38 L 204.5 33 L 222.5 32 L 722.5 172 L 733.5 177 L 740 184.5 L 743 194.5 L 743 268.5 L 756 272.5 Z"></path>
+    <path fill="#5A3324" stroke="#5A3324" stroke-width="16" stroke-linejoin="round" d="M 756 471.5 L 756 440.5 L 743.5 436 L 743 468.5 L 752.5 472 L 756 471.5 Z"></path>
+    <path fill="#5A3324" stroke="#5A3324" stroke-width="16" stroke-linejoin="round" d="M 745 796.5 L 753 789.5 L 756 782.5 L 756 639.5 L 743.5 636 L 742 796.5 L 745 796.5 Z"></path>
+
+    <!-- Page Edges (Top Edge & Right Fore-Edge) -->
+    <path fill="#F4EAD2" stroke="#F4EAD2" stroke-width="18" stroke-linejoin="round" d="M 641 226.5 L 694 193.5 L 222.5 60 L 210.5 60 L 203.5 62 L 161 87.5 L 619.5 218 L 641 226.5 Z"></path>
+    <path fill="#E6D5B3" stroke="#E6D5B3" stroke-width="18" stroke-linejoin="round" d="M 671 816.5 L 715 789.5 L 715 628.5 L 696.5 621 L 692 612.5 L 692 469.5 L 695 463.5 L 701.5 459 L 715 459.5 L 715 428.5 L 698.5 423 L 693 416.5 L 692 412.5 L 692 270.5 L 694 265.5 L 702.5 259 L 715 260.5 L 714.5 214 L 660 247.5 L 669 273.5 L 669 816.5 L 671 816.5 Z"></path>
+
+    <!-- Book Spine & Front Cover -->
+    <path fill="#6D3D2A" stroke="#6D3D2A" stroke-width="18" stroke-linejoin="round" d="M 165 738.5 L 165 118.5 L 111.5 103 L 111 706.5 L 116 718.5 L 126.5 728 L 161.5 739 L 165 738.5 Z"></path>
+    <path fill="#844932" stroke="#844932" stroke-width="18" stroke-linejoin="round" d="M 626 871.5 L 632.5 869 L 639 862.5 L 642 852.5 L 642 280.5 L 636 261.5 L 627.5 252 L 616.5 246 L 193.5 126 L 193 747.5 L 598.5 867 L 616.5 872 L 626 871.5 Z"></path>
+
+    <!-- Bookmark Tabs -->
+    <path fill="#ee4444" stroke="#ee4444" stroke-width="18" stroke-linejoin="round" d="M 772 413.5 L 778 408.5 L 779 405.5 L 778 315.5 L 771.5 307 L 765.5 304 L 720.5 291 L 720 400.5 L 763.5 414 L 772 413.5 Z"></path>
+    <path fill="#2980B9" stroke="#2980B9" stroke-width="18" stroke-linejoin="round" d="M 770 613.5 L 775.5 611 L 779 604.5 L 778 515.5 L 776 511.5 L 766.5 504 L 720.5 491 L 720 600.5 L 758.5 612 L 770 613.5 Z"></path>
+  </g><g transform="translate(417.5, 499) scale(1.38) translate(-417.5, -499)">
+    <g clip-path="url(#emblem-clip)">
+      <path fill="#2B1E1A" d="M 477.5 704 L 467.5 704 L 458.5 699 L 400.5 649 L 342.5 667 L 331.5 667 L 324.5 664 L 315 652.5 L 314 638.5 L 328 575.5 L 279 514.5 L 274 505.5 L 274 493.5 L 276 488.5 L 282.5 482 L 289.5 479 L 298.5 479 L 348.5 487 L 356 486.5 L 357 423.5 L 362 416.5 L 370.5 410 L 378.5 408 L 392 409.5 L 380.5 403 L 372 394.5 L 364 380.5 L 361 366.5 L 363 348.5 L 372 330.5 L 390 304.5 L 396 289.5 L 406.5 284 L 413.5 286 L 421 294.5 L 445 339.5 L 452 360.5 L 452 380.5 L 447 393.5 L 436.5 406 L 421.5 413 L 420 418.5 L 445.5 428 L 456 440.5 L 458 446.5 L 458 514.5 L 527.5 541 L 533 545.5 L 538 556.5 L 537 567.5 L 529.5 578 L 481 610.5 L 493 685.5 L 490 694.5 L 483.5 701 L 477.5 704 Z"></path>
+      <!-- Trims outer emblem outline thickness inward -->
+      <path fill="none" stroke="#844932" stroke-width="20" stroke-linejoin="round" d="M 477.5 704 L 467.5 704 L 458.5 699 L 400.5 649 L 342.5 667 L 331.5 667 L 324.5 664 L 315 652.5 L 314 638.5 L 328 575.5 L 279 514.5 L 274 505.5 L 274 493.5 L 276 488.5 L 282.5 482 L 289.5 479 L 298.5 479 L 348.5 487 L 356 486.5 L 357 423.5 L 362 416.5 L 370.5 410 L 378.5 408 L 392 409.5 L 380.5 403 L 372 394.5 L 364 380.5 L 361 366.5 L 363 348.5 L 372 330.5 L 390 304.5 L 396 289.5 L 406.5 284 L 413.5 286 L 421 294.5 L 445 339.5 L 452 360.5 L 452 380.5 L 447 393.5 L 436.5 406 L 421.5 413 L 420 418.5 L 445.5 428 L 456 440.5 L 458 446.5 L 458 514.5 L 527.5 541 L 533 545.5 L 538 556.5 L 537 567.5 L 529.5 578 L 481 610.5 L 493 685.5 L 490 694.5 L 483.5 701 L 477.5 704 Z"></path>
+
+      <!-- Candle Flame -->
+      <path fill="#FF8C24" stroke="#FF8C24" stroke-width="18" stroke-linejoin="round" d="M 422 382.5 L 425 376.5 L 425 364.5 L 416 341.5 L 407.5 327 L 390 354.5 L 389 369.5 L 393.5 378 L 399.5 370 L 403.5 368 L 411.5 368 L 418 372.5 L 420 382.5 L 422 382.5 Z"></path>
+
+      <!-- Candle Body -->
+      <path fill="#FFFDF5" stroke="#FFFDF5" stroke-width="18" stroke-linejoin="round" d="M 431 567.5 L 431 451.5 L 383.5 437 L 383 551.5 L 390.5 559 L 403.5 565 L 415.5 568 L 431 567.5 Z"></path>
+
+      <!-- Star -->
+      <path fill="#F5C33B" stroke="#F5C33B" stroke-width="18" stroke-linejoin="round" d="M 462 665.5 L 452 607.5 L 453 599.5 L 459.5 592 L 503 561.5 L 458.5 545 L 458 576.5 L 455 583.5 L 449.5 589 L 442.5 593 L 428.5 596 L 409.5 595 L 397.5 592 L 371.5 579 L 360 566.5 L 356 557.5 L 356 516.5 L 354.5 515 L 311.5 509 L 314 514.5 L 354 564.5 L 357 572.5 L 343 636.5 L 345.5 637 L 397.5 620 L 407.5 620 L 462 665.5 Z"></path>
+    </g>
+  </g></svg></g></g></svg>
