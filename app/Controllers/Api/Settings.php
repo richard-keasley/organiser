@@ -14,15 +14,13 @@ public function getIndex() {
 
 public function postSet() {
 	try {
-		$name = $this->request->getPost('name');
-		$type = $this->request->getPost('type');
-		$value = $this->request->getPost('value');
-		$value = match($type) {
-			'booleanx' => (int) $value,
-			default => $value
-		};
+		$vartype = $this->request->getPost('type');
+		$name = filterpost($this->request->getPost('name'));
+		$value = filterpost($this->request->getPost('value'), $vartype);
 		service('settings')->set($name, $value);
-		return $this->respond($this->request->getPost());
+
+		$retval = [$name => $value];
+		return $this->respond($retval);
 	}
 	catch(\throwable $ex) {
 		return $this->fail($ex->getMessage());

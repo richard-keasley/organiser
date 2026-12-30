@@ -6,9 +6,11 @@ $tbody = [];
 foreach($house->events as $event) {
 	$title = $event->type['EvTypeDes'];
 	
-	$description = $event->EvDes;
-	$annual = $event->type['EvTypeFreq']===\App\Models\EventTypes::YEAR;
-	if($annual) $description .= " ({$event->EvDate0->age})";
+	$description = esc($event->EvDes);
+	if($event->EvDate0) {
+		$annual = $event->type['EvTypeFreq']===\App\Models\EventTypes::YEAR;
+		if($annual) $description .= " ({$event->EvDate0->age})";
+	}
 		
 	$class = '';
 	$btn = '';

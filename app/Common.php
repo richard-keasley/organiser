@@ -1,19 +1,6 @@
 <?php
-
-/**
- * The goal of this file is to allow developers a location
- * where they can overwrite core procedural functions and
- * replace them with their own. This file is loaded during
- * the bootstrap process and is called during the framework's
- * execution.
- *
- * This can be looked at as a `master helper` file that is
- * loaded early on, and may also contain additional functions
- * that you'd like to use throughout your entire application
- *
- * @see: https://codeigniter.com/user_guide/extending/common.html
- */
-
+// colours are stored as single decimal number
+// MS Access uses these
 function colour_dechex(int $dec) : string {
 	$val = dechex($dec); 
 	$val = str_pad($val, 6, "0", STR_PAD_LEFT);
@@ -23,6 +10,19 @@ function colour_dechex(int $dec) : string {
 function colour_hexdec(string $hex) : int {
 	$hex = trim($hex, '#');
 	return hexdec($hex);
+}
+
+function filterpost(?string $value, $vartype='string') {
+	if(is_null($value)) return $value;
+	
+	$value = trim(preg_replace('/\h+/', ' ', $value));
+	$value = trim(preg_replace('/\v+/', "\r\n", $value));
+	return match($vartype) {
+		'int' => (int) $value,
+		'bool', 'boolean' => (int) $value ? true : false,
+		'hexcol' => colour_hexdec($value),
+		default => $value
+	};
 }
 
 /**

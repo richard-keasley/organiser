@@ -10,12 +10,12 @@ use ResponseTrait;
 
 private function filterpost() {
 	$allowed = ['HouseTitle', 'defName2'];
-	$postvals = [];
 	
+	$postvals = [];
 	foreach($allowed as $key) {
 		$val = $this->request->getPost($key);
 		if($val!==null) {
-			$postvals[$key] = trim($val);
+			$postvals[$key] = filterpost($val);
 		}
 	}
 	return new \App\Entities\House($postvals);

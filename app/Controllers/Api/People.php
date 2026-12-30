@@ -15,7 +15,7 @@ public function getIndex() {
 private function filterpost() {
 	$postvals = [];
 	foreach($this->request->getPost() as $key=>$val) {
-		$postvals[$key] = trim($val);
+		$postvals[$key] = filterpost($val);
 	}
 	return new \App\Entities\Person($postvals);
 }

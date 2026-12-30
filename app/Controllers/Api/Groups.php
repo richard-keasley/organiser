@@ -16,16 +16,13 @@ private $model = 'Groups';
 private $pkey = 'GroupID';
 
 private function filterpost() {
-	$types = [
+	$vartypes = [
 		'GroupID' => 'int',
 	];
 	$retval = [];
 	foreach($this->request->getPost() as $key=>$val) {
-		$type = $types[$key] ?? 'string';
-		$retval[$key] = match($type) {
-			'int' => (int) $val,
-			default => trim ($val)
-		};
+		$vartype = $vartypes[$key] ?? 'string';
+		$retval[$key] = filterpost($val);
 	}
 	return $retval;
 }

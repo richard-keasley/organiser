@@ -17,7 +17,7 @@ private $dates = ['EvDate0', 'EvDate', 'RemDate', 'nextdate'];
 private function filterpost() {
 	$postvals = [];
 	foreach($this->request->getPost() as $key=>$val) {
-		$val = trim($val);
+		$val = filterpost($val);
 		if(in_array($key, $this->dates)) {
 			$val = $val ? new \CodeIgniter\I18n\Time($val) : null ;
 		}

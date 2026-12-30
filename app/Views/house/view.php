@@ -30,7 +30,7 @@ foreach($house->contacts as $contact) {
 	echo $contact->icon;
 	?>
 	<div class="d-sm-flex gap-2"><?php
-	printf($format, $contact->link, $contact->ConDes);
+	printf($format, $contact->link, esc($contact->ConDes));
 	?></div>
 	<?php
 }
@@ -38,6 +38,12 @@ foreach($house->contacts as $contact) {
 </div>
 <?php echo $f_close;
 }
+
+if($house->events) { ?>
+<section id="reminders-container"><?php
+echo $this->include('house/view-events');
+?></section>
+<?php }
 
 if($house->groups) {
 printf($f_open, 'green'); ?>
@@ -51,12 +57,6 @@ foreach($house->groups as $group) {
 ?></ul>
 <?php echo $f_close; 
 }
-
-if($house->events) { ?>
-<section id="reminders-container"><?php
-echo $this->include('house/view-events');
-?></section>
-<?php  	}
 
 $this->endSection();
 

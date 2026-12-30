@@ -41,7 +41,7 @@ public function postSave() {
 		
 		$update = [];
 		foreach(array_keys($this->data['user_fields']) as $key) {
-			$value = trim($this->request->getPost($key));
+			$value = filterpost($this->request->getPost($key));
 			if($value) $update[$key] = $value;
 		}
 		if($update) {

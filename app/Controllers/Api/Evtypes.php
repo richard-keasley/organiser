@@ -16,18 +16,15 @@ private $model = 'EventTypes';
 private $pkey = 'EvTypeID';
 
 private function filterpost() {
-	$types = [
+	$vartypes = [
 		'EvTypeID' => 'int',
 		'EvTypeFontColour' => 'hexcol',
+		'EvTypeRemDays' => 'int',
 	];
 	$retval = [];
 	foreach($this->request->getPost() as $key=>$val) {
-		$type = $types[$key] ?? 'string';
-		$retval[$key] = match($type) {
-			'int' => (int) $val,
-			'hexcol' => colour_hexdec($val),
-			default => trim ($val)
-		};
+		$vartype = $vartypes[$key] ?? 'string';
+		$retval[$key] = filterpost($val);
 	}
 	return $retval;
 }

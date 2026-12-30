@@ -33,7 +33,7 @@ function getLink() {
 		$attrs = ['title' => $ex->getMessage(), 'class'=>"bg-danger-subtle"];
 	}
 	
-	$label = nl2br($this->ConAdd);
+	$label = nl2br(esc($this->ConAdd));
 	return sprintf('<a %s>%s</a>', stringify_attributes($attrs), $label);
 }
 

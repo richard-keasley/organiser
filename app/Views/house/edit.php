@@ -48,18 +48,19 @@ echo $this->include('house/edit-contacts');
 </fieldset>
 
 <fieldset>
+<legend>Events</legend>
+<div id="edit-events" class="houseedit-table"><?php 
+echo $this->include('house/edit-events');
+?></div>
+</fieldset>
+
+<fieldset>
 <legend>Groups</legend>
 <div id="edit-groups" class="houseedit-table"><?php 
 echo $this->include('house/edit-groups');
 ?></div>
 </fieldset>
 
-<fieldset>
-<legend>Events</legend>
-<div id="edit-events" class="houseedit-table"><?php 
-echo $this->include('house/edit-events');
-?></div>
-</fieldset>
 <?php $this->endSection();
 
 $this->section('nav');
