@@ -20,9 +20,14 @@ function inhouse($id) {
 		$retval = $this->where('HouseID', $id)->findAll();
 		$sortby = [];
 		foreach($retval as $person) {
-		$sortby[] = $person->Name1==static::houseperson ? 
-			['',''] : 
-			[$person->Name1, $person->Name2] ;
+			$sortby[] = $person->Name1==static::houseperson ? 
+				0 : 
+				$person->PersonID ;
+			/*
+			$sortby[] = $person->Name1==static::houseperson ? 
+				['',''] : 
+				[$person->Name1, $person->Name2] ;
+			*/
 		}
 		array_multisort($sortby, SORT_ASC, $retval);
 		\App\Libraries\cache::set($ckey, $retval);
