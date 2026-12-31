@@ -7,7 +7,7 @@ echo $this->renderSection('head');
 <body id="body-app">
 <?php
 $attrs = [
-	'class' => "img-brand",
+	'class' => "img-brand d-print-none",
 	'src' => site_url('app/favicon/favicon.svg'),
 ];
 echo img($attrs);
