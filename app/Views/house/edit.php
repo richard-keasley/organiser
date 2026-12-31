@@ -64,6 +64,9 @@ echo $this->include('house/edit-groups');
 <?php $this->endSection();
 
 $this->section('nav');
+
+echo new \App\Cells\reload;
+
 $href = "view/{$house->HouseID}";
 $label = '<i class="bi bi-eye"></i>';
 $attrs = [
